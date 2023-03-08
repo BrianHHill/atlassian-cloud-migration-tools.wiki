@@ -1,4 +1,4 @@
-Problem: Some customer sites will need to develop internal tools to help with parsing through large content collections in order to ID content that will not migrate. These are contained in disparate pieces of support documentation that needs consolidation into a reference table or list that can be used to parse out and ID problematic macros, differentiating them from macros that stand a better chance of migrating.
+**Problem:** Some customer sites will need to develop internal tools to help with parsing through large content collections in order to ID content that will not migrate. These are contained in disparate pieces of support documentation that needs consolidation into a reference table or list that can be used to parse out and ID problematic macros, differentiating them from macros that stand a better chance of migrating.
 
 Long term accuracy of this list is not guaranteed as Atlassian marketplace vendors are constantly working to address the functionality mismatch arising from architectural differences between Server/DC products and Cloud.
 
