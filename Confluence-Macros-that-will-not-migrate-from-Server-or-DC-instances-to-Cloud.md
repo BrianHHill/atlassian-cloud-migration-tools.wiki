@@ -1,5 +1,14 @@
 Problem: Some customer sites will need to develop internal tools to help with parsing through large content collections in order to ID content that will not migrate. These are contained in disparate pieces of support documentation that needs consolidation into a reference table or list that can be used to parse out and ID problematic macros, differentiating them from macros that stand a better chance of migrating.
 
+Long term accuracy of this list is not guaranteed as Atlassian marketplace vendors are constantly working to address the functionality mismatch arising from architectural differences between Server/DC products and Cloud.
+
+# Atlassian macros
+Identified in [https://confluence.atlassian.com/confcloud/converting-pages-to-the-new-editor-993930226.html](https://confluence.atlassian.com/confcloud/converting-pages-to-the-new-editor-993930226.html) noting that these macros may work in legacy confluence editor but not the new fabric editor.
+
+* warning-macro - aka ac:structured-macro ac:name="warning"
+* codeblock-macro - aka ac:structured-macro ac:name="code"
+
+
 # ServiceRocket Scaffolding macros
 
 Identified in [https://docs.servicerocket.com/scaffolding-cloud/knowledge-base/how-do-i-find-all-scaffolding-server-macros-that-s-not-converted-to-scaffolding-cloud-format-yet](https://docs.servicerocket.com/scaffolding-cloud/knowledge-base/how-do-i-find-all-scaffolding-server-macros-that-s-not-converted-to-scaffolding-cloud-format-yet) but restructured to set out as a list:
