@@ -1,3 +1,6 @@
+Problem: Some customer sites will need to develop internal tools to help with parsing through large content collections in order to ID content that will not migrate. These are contained in disparate pieces of support documentation that needs consolidation into a reference table or list that can be used to parse out and ID problematic macros, differentiating them from macros that stand a better chance of migrating.
+
+
 # ServiceRocket Reporting macros
 
 Identified in [https://docs.servicerocket.com/reporting/macro-reference](https://docs.servicerocket.com/reporting/macro-reference) but none of which will migrate, according to [https://docs.servicerocket.com/migration/confluence-server-to-confluence-cloud#ProdServer-1487733772](https://docs.servicerocket.com/migration/confluence-server-to-confluence-cloud#ProdServer-1487733772)
